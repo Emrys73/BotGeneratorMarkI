@@ -1,0 +1,42 @@
+{
+    "services": {
+        "database": {
+            "name": "Database Service",
+            "description": "SQLite database operations with async support",
+            "framework": "aiogram",
+            "dependencies": [
+                "aiosqlite>=0.19.0"
+            ],
+            "complexity": "moderate",
+            "template_path": "services/database.py"
+        },
+        "scheduler": {
+            "name": "Scheduler Service",
+            "description": "Job scheduling for reminders and notifications",
+            "framework": "aiogram",
+            "dependencies": [
+                "apscheduler>=3.10.0"
+            ],
+            "complexity": "moderate",
+            "template_path": "services/scheduler.py"
+        },
+        "csv_exporter": {
+            "name": "CSV Exporter Service",
+            "description": "Export data to CSV files",
+            "framework": "aiogram",
+            "dependencies": [],
+            "complexity": "simple",
+            "template_path": "services/csv_exporter.py"
+        },
+        "api_service": {
+            "name": "External API Service",
+            "description": "Generic external API integration",
+            "framework": "aiogram",
+            "dependencies": [
+                "aiohttp>=3.9.0"
+            ],
+            "complexity": "simple",
+            "template_path": "services/api_service.py"
+        }
+    }
+}

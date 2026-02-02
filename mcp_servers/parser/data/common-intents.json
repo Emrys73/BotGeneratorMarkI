@@ -1,0 +1,114 @@
+{
+    "bot_types": {
+        "expense_tracker": {
+            "count": 247,
+            "success_rate": 0.94,
+            "common_features": [
+                "database",
+                "categories",
+                "export",
+                "tracking"
+            ],
+            "keywords": [
+                "expense",
+                "spending",
+                "budget",
+                "money tracker"
+            ]
+        },
+        "reminder": {
+            "count": 189,
+            "success_rate": 0.91,
+            "common_features": [
+                "reminder",
+                "database",
+                "categories"
+            ],
+            "keywords": [
+                "reminder",
+                "remind me",
+                "alert",
+                "notification"
+            ]
+        },
+        "quiz": {
+            "count": 156,
+            "success_rate": 0.88,
+            "common_features": [
+                "quiz",
+                "database",
+                "analytics"
+            ],
+            "keywords": [
+                "quiz",
+                "trivia",
+                "question",
+                "test"
+            ]
+        },
+        "echo": {
+            "count": 423,
+            "success_rate": 0.98,
+            "common_features": [],
+            "keywords": [
+                "echo",
+                "repeat",
+                "simple bot"
+            ]
+        },
+        "weather": {
+            "count": 134,
+            "success_rate": 0.85,
+            "common_features": [
+                "api"
+            ],
+            "keywords": [
+                "weather",
+                "forecast",
+                "temperature"
+            ]
+        },
+        "news": {
+            "count": 98,
+            "success_rate": 0.82,
+            "common_features": [
+                "api",
+                "categories"
+            ],
+            "keywords": [
+                "news",
+                "headlines",
+                "articles"
+            ]
+        },
+        "todo": {
+            "count": 312,
+            "success_rate": 0.92,
+            "common_features": [
+                "database",
+                "categories",
+                "reminder"
+            ],
+            "keywords": [
+                "todo",
+                "task",
+                "checklist",
+                "to-do"
+            ]
+        },
+        "poll": {
+            "count": 167,
+            "success_rate": 0.89,
+            "common_features": [
+                "database",
+                "analytics"
+            ],
+            "keywords": [
+                "poll",
+                "vote",
+                "voting",
+                "survey"
+            ]
+        }
+    }
+}

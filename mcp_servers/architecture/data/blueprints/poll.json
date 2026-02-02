@@ -1,0 +1,28 @@
+{
+    "name": "poll",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "create_poll",
+        "vote",
+        "results"
+    ],
+    "services": [
+        "database",
+        "poll_manager",
+        "analytics"
+    ],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "aiosqlite>=0.19.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN",
+        "DB_PATH"
+    ],
+    "needs_fsm": true,
+    "complexity": "moderate",
+    "description": "Poll/voting bot with analytics and results visualization"
+}

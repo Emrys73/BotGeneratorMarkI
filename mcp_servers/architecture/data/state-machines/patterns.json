@@ -1,0 +1,115 @@
+{
+    "state_machine_patterns": {
+        "simple_conversation": {
+            "description": "Simple conversation flow for collecting user input",
+            "states": [
+                "WAITING_INPUT",
+                "PROCESSING",
+                "COMPLETE"
+            ],
+            "transitions": {
+                "WAITING_INPUT": [
+                    "PROCESSING"
+                ],
+                "PROCESSING": [
+                    "COMPLETE"
+                ],
+                "COMPLETE": []
+            },
+            "use_cases": [
+                "echo",
+                "weather",
+                "simple bots"
+            ]
+        },
+        "multi_step_creation": {
+            "description": "Multi-step item creation with validation",
+            "states": [
+                "WAITING_TITLE",
+                "WAITING_DESCRIPTION",
+                "WAITING_CATEGORY",
+                "CONFIRM",
+                "COMPLETE"
+            ],
+            "transitions": {
+                "WAITING_TITLE": [
+                    "WAITING_DESCRIPTION"
+                ],
+                "WAITING_DESCRIPTION": [
+                    "WAITING_CATEGORY"
+                ],
+                "WAITING_CATEGORY": [
+                    "CONFIRM"
+                ],
+                "CONFIRM": [
+                    "COMPLETE",
+                    "WAITING_TITLE"
+                ],
+                "COMPLETE": []
+            },
+            "use_cases": [
+                "expense tracker",
+                "todo list",
+                "note taking"
+            ]
+        },
+        "quiz_flow": {
+            "description": "Quiz/test taking flow with scoring",
+            "states": [
+                "START_QUIZ",
+                "ASKING_QUESTION",
+                "WAITING_ANSWER",
+                "SHOW_RESULT",
+                "QUIZ_COMPLETE"
+            ],
+            "transitions": {
+                "START_QUIZ": [
+                    "ASKING_QUESTION"
+                ],
+                "ASKING_QUESTION": [
+                    "WAITING_ANSWER"
+                ],
+                "WAITING_ANSWER": [
+                    "SHOW_RESULT"
+                ],
+                "SHOW_RESULT": [
+                    "ASKING_QUESTION",
+                    "QUIZ_COMPLETE"
+                ],
+                "QUIZ_COMPLETE": []
+            },
+            "use_cases": [
+                "quiz",
+                "poll",
+                "survey"
+            ]
+        },
+        "reminder_creation": {
+            "description": "Reminder creation with time/date parsing",
+            "states": [
+                "WAITING_MESSAGE",
+                "WAITING_TIME",
+                "CONFIRM",
+                "COMPLETE"
+            ],
+            "transitions": {
+                "WAITING_MESSAGE": [
+                    "WAITING_TIME"
+                ],
+                "WAITING_TIME": [
+                    "CONFIRM"
+                ],
+                "CONFIRM": [
+                    "COMPLETE",
+                    "WAITING_MESSAGE"
+                ],
+                "COMPLETE": []
+            },
+            "use_cases": [
+                "reminder",
+                "scheduler",
+                "notification"
+            ]
+        }
+    }
+}

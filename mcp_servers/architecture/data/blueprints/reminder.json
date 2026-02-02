@@ -1,0 +1,30 @@
+{
+    "name": "reminder",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "remind",
+        "list",
+        "cancel"
+    ],
+    "services": [
+        "database",
+        "scheduler",
+        "notifier"
+    ],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "aiosqlite>=0.19.0",
+        "apscheduler>=3.10.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN",
+        "DB_PATH",
+        "TIMEZONE"
+    ],
+    "needs_fsm": true,
+    "complexity": "moderate",
+    "description": "Reminder bot with scheduled notifications and database storage"
+}

@@ -1,0 +1,111 @@
+{
+    "database": [
+        "database",
+        "db",
+        "sqlite",
+        "postgres",
+        "mysql",
+        "store data",
+        "save data",
+        "persist"
+    ],
+    "payments": [
+        "payment",
+        "pay",
+        "stripe",
+        "paypal",
+        "money",
+        "transaction",
+        "billing",
+        "checkout"
+    ],
+    "api": [
+        "api",
+        "external",
+        "fetch",
+        "http",
+        "request",
+        "weather",
+        "news",
+        "rest"
+    ],
+    "categories": [
+        "category",
+        "categories",
+        "group",
+        "tag",
+        "classify",
+        "organize"
+    ],
+    "export": [
+        "export",
+        "csv",
+        "excel",
+        "download",
+        "file",
+        "spreadsheet"
+    ],
+    "reminder": [
+        "reminder",
+        "notify",
+        "alert",
+        "schedule",
+        "notification",
+        "alarm"
+    ],
+    "search": [
+        "search",
+        "find",
+        "query",
+        "filter",
+        "lookup"
+    ],
+    "authentication": [
+        "auth",
+        "login",
+        "signup",
+        "register",
+        "user",
+        "account"
+    ],
+    "analytics": [
+        "analytics",
+        "stats",
+        "statistics",
+        "report",
+        "chart",
+        "graph"
+    ],
+    "media": [
+        "image",
+        "photo",
+        "video",
+        "audio",
+        "file upload",
+        "media"
+    ],
+    "quiz": [
+        "quiz",
+        "question",
+        "answer",
+        "test",
+        "poll",
+        "survey"
+    ],
+    "tracking": [
+        "track",
+        "log",
+        "record",
+        "history"
+    ],
+    "ai": [
+        "ai",
+        "chatgpt",
+        "gpt",
+        "gemini",
+        "claude",
+        "llm",
+        "openai",
+        "machine learning"
+    ]
+}

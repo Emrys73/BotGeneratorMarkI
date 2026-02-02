@@ -1,0 +1,72 @@
+{
+    "aiogram": {
+        "version": "3.x",
+        "best_practices": [
+            {
+                "title": "Use Router for handler organization",
+                "description": "Group related handlers in Router objects for better organization",
+                "example": "router = Router()\n@router.message(Command('start'))"
+            },
+            {
+                "title": "Implement FSM for multi-step conversations",
+                "description": "Use Finite State Machine (FSM) for complex conversational flows",
+                "example": "from aiogram.fsm.state import State, StatesGroup"
+            },
+            {
+                "title": "Use middleware for cross-cutting concerns",
+                "description": "Implement middleware for logging, authentication, rate limiting",
+                "example": "router.message.middleware(LoggingMiddleware())"
+            },
+            {
+                "title": "Separate business logic from handlers",
+                "description": "Keep handlers thin, move business logic to services",
+                "example": "await database_service.add_expense(amount, category)"
+            },
+            {
+                "title": "Use environment variables for configuration",
+                "description": "Never hardcode tokens or sensitive data",
+                "example": "BOT_TOKEN = os.getenv('BOT_TOKEN')"
+            },
+            {
+                "title": "Implement proper error handling",
+                "description": "Catch exceptions and provide user-friendly error messages",
+                "example": "try:\n    ...\nexcept Exception as e:\n    await message.answer('An error occurred')"
+            },
+            {
+                "title": "Use filters for command matching",
+                "description": "Leverage aiogram's filter system for clean command handling",
+                "example": "@router.message(Command('start'))"
+            }
+        ]
+    },
+    "telegraf": {
+        "version": "4.x",
+        "best_practices": [
+            {
+                "title": "Use Scenes for multi-step flows",
+                "description": "Implement Scenes for complex conversational wizards",
+                "example": "const scene = new Scenes.BaseScene('registration')"
+            },
+            {
+                "title": "Implement middleware for common tasks",
+                "description": "Use middleware for logging, session management, etc.",
+                "example": "bot.use(session())"
+            },
+            {
+                "title": "Separate handlers into modules",
+                "description": "Keep handler files focused and modular",
+                "example": "bot.use(require('./handlers/start'))"
+            },
+            {
+                "title": "Use environment variables",
+                "description": "Never hardcode sensitive information",
+                "example": "const token = process.env.BOT_TOKEN"
+            },
+            {
+                "title": "Implement error handling",
+                "description": "Catch and log errors gracefully",
+                "example": "bot.catch((err, ctx) => { console.error(err) })"
+            }
+        ]
+    }
+}

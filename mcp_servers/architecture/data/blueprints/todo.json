@@ -1,0 +1,30 @@
+{
+    "name": "todo",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "add",
+        "list",
+        "done",
+        "delete",
+        "categories"
+    ],
+    "services": [
+        "database",
+        "task_manager",
+        "category_manager"
+    ],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "aiosqlite>=0.19.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN",
+        "DB_PATH"
+    ],
+    "needs_fsm": true,
+    "complexity": "moderate",
+    "description": "Todo list bot with task management and categories"
+}

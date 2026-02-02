@@ -1,0 +1,25 @@
+{
+    "name": "weather",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "weather",
+        "forecast"
+    ],
+    "services": [
+        "weather_api"
+    ],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "aiohttp>=3.9.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN",
+        "WEATHER_API_KEY"
+    ],
+    "needs_fsm": false,
+    "complexity": "simple",
+    "description": "Weather bot using external weather API"
+}

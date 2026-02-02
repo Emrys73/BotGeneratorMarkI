@@ -1,0 +1,29 @@
+{
+    "name": "quiz",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "quiz",
+        "answer",
+        "score",
+        "leaderboard"
+    ],
+    "services": [
+        "database",
+        "quiz_manager",
+        "scoring"
+    ],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "aiosqlite>=0.19.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN",
+        "DB_PATH"
+    ],
+    "needs_fsm": true,
+    "complexity": "moderate",
+    "description": "Quiz bot with multiple choice questions, scoring system, and leaderboard"
+}

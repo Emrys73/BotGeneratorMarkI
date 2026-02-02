@@ -1,0 +1,40 @@
+{
+    "handlers": {
+        "start": {
+            "name": "Start Handler",
+            "description": "Welcome message and bot introduction",
+            "framework": "aiogram",
+            "complexity": "simple",
+            "template_path": "handlers/start.py"
+        },
+        "help": {
+            "name": "Help Handler",
+            "description": "Show available commands and usage instructions",
+            "framework": "aiogram",
+            "complexity": "simple",
+            "template_path": "handlers/help.py"
+        },
+        "add": {
+            "name": "Add Item Handler",
+            "description": "Add new item with FSM for multi-step input",
+            "framework": "aiogram",
+            "complexity": "moderate",
+            "requires_fsm": true,
+            "template_path": "handlers/add.py"
+        },
+        "list": {
+            "name": "List Items Handler",
+            "description": "Display items with pagination",
+            "framework": "aiogram",
+            "complexity": "simple",
+            "template_path": "handlers/list.py"
+        },
+        "delete": {
+            "name": "Delete Item Handler",
+            "description": "Delete item by ID",
+            "framework": "aiogram",
+            "complexity": "simple",
+            "template_path": "handlers/delete.py"
+        }
+    }
+}

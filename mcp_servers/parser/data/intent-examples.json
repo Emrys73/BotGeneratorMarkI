@@ -1,0 +1,103 @@
+{
+    "examples": [
+        {
+            "prompt": "Create an expense tracker bot with categories and CSV export",
+            "parsed_intent": {
+                "bot_type": "expense_tracker",
+                "purpose": "Track expenses with categorization and export capabilities",
+                "features": [
+                    "database",
+                    "categories",
+                    "export",
+                    "tracking"
+                ],
+                "commands": [
+                    "add",
+                    "list",
+                    "delete",
+                    "export",
+                    "categories"
+                ]
+            }
+        },
+        {
+            "prompt": "I want a reminder bot that can notify me at specific times",
+            "parsed_intent": {
+                "bot_type": "reminder",
+                "purpose": "Send reminders at scheduled times",
+                "features": [
+                    "reminder",
+                    "database"
+                ],
+                "commands": [
+                    "remind",
+                    "list",
+                    "cancel"
+                ]
+            }
+        },
+        {
+            "prompt": "Build a quiz bot with multiple choice questions and scoring",
+            "parsed_intent": {
+                "bot_type": "quiz",
+                "purpose": "Conduct quizzes with scoring system",
+                "features": [
+                    "quiz",
+                    "database",
+                    "analytics"
+                ],
+                "commands": [
+                    "start",
+                    "answer",
+                    "score",
+                    "leaderboard"
+                ]
+            }
+        },
+        {
+            "prompt": "Simple echo bot that repeats what I say",
+            "parsed_intent": {
+                "bot_type": "echo",
+                "purpose": "Repeat user messages",
+                "features": [],
+                "commands": [
+                    "echo",
+                    "start"
+                ]
+            }
+        },
+        {
+            "prompt": "Weather bot using OpenWeatherMap API",
+            "parsed_intent": {
+                "bot_type": "weather",
+                "purpose": "Provide weather information using external API",
+                "features": [
+                    "api"
+                ],
+                "commands": [
+                    "weather",
+                    "forecast"
+                ]
+            }
+        },
+        {
+            "prompt": "Todo list bot with tasks and categories",
+            "parsed_intent": {
+                "bot_type": "todo",
+                "purpose": "Manage todo tasks with categories",
+                "features": [
+                    "database",
+                    "categories",
+                    "tracking"
+                ],
+                "commands": [
+                    "add",
+                    "list",
+                    "done",
+                    "delete",
+                    "categories"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "echo",
+    "framework": "aiogram",
+    "handlers": [
+        "start",
+        "help",
+        "echo"
+    ],
+    "services": [],
+    "dependencies": [
+        "aiogram>=3.0.0",
+        "python-dotenv>=1.0.0"
+    ],
+    "config_vars": [
+        "BOT_TOKEN"
+    ],
+    "needs_fsm": false,
+    "complexity": "simple",
+    "description": "Simple echo bot that repeats user messages"
+}

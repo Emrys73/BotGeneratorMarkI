@@ -1,0 +1,106 @@
+{
+    "patterns": [
+        {
+            "id": "expense_tracker_v1",
+            "name": "Expense Tracker",
+            "bot_type": "expense_tracker",
+            "framework": "aiogram",
+            "version": "1.0",
+            "description": "Expense tracking bot with categories, database storage, and CSV export",
+            "created": "2026-01-15",
+            "usage_count": 247,
+            "success_rate": 0.94,
+            "user_rating": 4.6,
+            "features": [
+                "database",
+                "categories",
+                "export",
+                "tracking"
+            ],
+            "handlers": [
+                "start",
+                "help",
+                "add",
+                "list",
+                "delete",
+                "export",
+                "categories"
+            ],
+            "services": [
+                "database",
+                "category_manager",
+                "csv_exporter"
+            ],
+            "complexity": "moderate",
+            "has_fsm": true,
+            "files": {
+                "main.py": "templates_lib/data/bot-patterns/expense_tracker_v1/main.py",
+                "handlers/start.py": "templates_lib/data/bot-patterns/expense_tracker_v1/handlers/start.py",
+                "handlers/add.py": "templates_lib/data/bot-patterns/expense_tracker_v1/handlers/add.py",
+                "services/database.py": "templates_lib/data/bot-patterns/expense_tracker_v1/services/database.py"
+            }
+        },
+        {
+            "id": "echo_v1",
+            "name": "Echo Bot",
+            "bot_type": "echo",
+            "framework": "aiogram",
+            "version": "1.0",
+            "description": "Simple echo bot that repeats user messages",
+            "created": "2026-01-10",
+            "usage_count": 423,
+            "success_rate": 0.98,
+            "user_rating": 4.8,
+            "features": [],
+            "handlers": [
+                "start",
+                "help",
+                "echo"
+            ],
+            "services": [],
+            "complexity": "simple",
+            "has_fsm": false,
+            "files": {
+                "main.py": "templates_lib/data/bot-patterns/echo_v1/main.py",
+                "handlers/start.py": "templates_lib/data/bot-patterns/echo_v1/handlers/start.py",
+                "handlers/echo.py": "templates_lib/data/bot-patterns/echo_v1/handlers/echo.py"
+            }
+        },
+        {
+            "id": "reminder_v1",
+            "name": "Reminder Bot",
+            "bot_type": "reminder",
+            "framework": "aiogram",
+            "version": "1.0",
+            "description": "Reminder bot with scheduled notifications",
+            "created": "2026-01-12",
+            "usage_count": 189,
+            "success_rate": 0.91,
+            "user_rating": 4.5,
+            "features": [
+                "reminder",
+                "database"
+            ],
+            "handlers": [
+                "start",
+                "help",
+                "remind",
+                "list",
+                "cancel"
+            ],
+            "services": [
+                "database",
+                "scheduler",
+                "notifier"
+            ],
+            "complexity": "moderate",
+            "has_fsm": true,
+            "files": {
+                "main.py": "templates_lib/data/bot-patterns/reminder_v1/main.py",
+                "handlers/start.py": "templates_lib/data/bot-patterns/reminder_v1/handlers/start.py",
+                "handlers/remind.py": "templates_lib/data/bot-patterns/reminder_v1/handlers/remind.py",
+                "services/scheduler.py": "templates_lib/data/bot-patterns/reminder_v1/services/scheduler.py"
+            }
+        }
+    ]
+}
